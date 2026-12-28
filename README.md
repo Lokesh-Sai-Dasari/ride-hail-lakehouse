@@ -2,8 +2,6 @@
 
 On 5 January 2025 New York began charging vehicles to enter Manhattan south of 60th Street. This project loads the city's public record of every Uber and Lyft trip for three half-years, 357 million trips, and asks one question: **did rides inside the toll area get faster?**
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ## What it found (January to June, 2023 to 2025)
 
 Average speed during the hours when the full toll applies:
